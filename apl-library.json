@@ -1,0 +1,20 @@
+{
+  "name": "ab_library",
+  "package": "AB-library",
+  "version": "1.0.0",
+  "title": "مكتبة ab_library — مكتبة AB_library للغة APL للغة APL",
+  "description": "مكتبة AB_library للغة APL. كلمات عربية للغة APL تلف حزمة AB_library.",
+  "entry": "ab_library_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "AB-library"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ab_library"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ab_library"
+}
